@@ -35,53 +35,6 @@ I'm a Computer Science graduate passionate about developing modern web and mobil
 
 ---
 
-## 💼 Experience
-
-### IT Intern — Meezan Bank
-
-- Network and connectivity troubleshooting.
-- Windows installation and system configuration.
-- Printer installation and email troubleshooting.
-- Practical IT support and networking experience.
-
-### Mobile App Engineering Intern — Excelerate
-
-- Flutter mobile application development.
-- Mobile development workflows and practical experience.
-
----
-
-## 🚀 Featured Projects
-
-### 💬 Chatify
-
-**Flutter | Firebase | Cloud Firestore**
-
-Real-time one-to-one messaging application.
-
-- Firebase authentication.
-- Real-time messaging.
-- User search and profiles.
-- Conversation management.
-
-[View Project](https://github.com/afaqofficial44-eng/Chatify)
-
-### 💳 E-Wallet
-
-**Flutter | Dart | Firebase**
-
-A modern mobile wallet application.
-
-- Customizable themes.
-- Discover and rewards.
-- Rewarded advertisements.
-- User authentication.
-- Profile management.
-
-[View Project](https://github.com/afaqofficial44-eng/E_Wallet)
-
----
-
 ## 📊 GitHub Analytics
 
 <p align="center">
